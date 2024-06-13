@@ -132,7 +132,7 @@ tf.random.set_seed(1)
 np.random.seed(1)
 
 ## Set-up the dataset
-mnist_trainset = mnist['train']
+mnist_trainset = mnist['image500']
 mnist_trainset = mnist_trainset.map(preprocess)
 
 mnist_trainset = mnist_trainset.shuffle(10000)

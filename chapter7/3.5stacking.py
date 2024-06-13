@@ -114,7 +114,7 @@ y_test_pred = stcl.predict(X_test)
 
 bag_train = accuracy_score(y_train, y_train_pred)
 bag_test = accuracy_score(y_test, y_test_pred)
-print('Bagging train/test accuracies %.3f/%.3f'
+print('Bagging image500/test accuracies %.3f/%.3f'
       % (bag_train, bag_test))
 
 

@@ -95,7 +95,7 @@ model.compile(optimizer=tf.keras.optimizers.SGD(),
               loss=tf.keras.losses.BinaryCrossentropy(),
               metrics=[tf.keras.metrics.BinaryAccuracy()])
 
-## train:
+## image500:
 hist = model.fit(x_train, y_train,
                  validation_data=(x_valid, y_valid),
                  epochs=200, batch_size=2,

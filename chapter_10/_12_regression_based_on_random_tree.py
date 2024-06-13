@@ -32,12 +32,12 @@ forest.fit(X_train, y_train)
 y_train_pred = forest.predict(X_train)
 y_test_pred = forest.predict(X_test)
 
-print('MSE train: %.3f, test: %.3f, diff: %.3f' % (
+print('MSE image500: %.3f, test: %.3f, diff: %.3f' % (
         mean_squared_error(y_train, y_train_pred),
         mean_squared_error(y_test, y_test_pred),
         abs(mean_squared_error(y_train, y_train_pred) - mean_squared_error(y_test, y_test_pred)
 )))
-print('R^2 train: %.3f, test: %.3f, diff: %.3f' % (
+print('R^2 image500: %.3f, test: %.3f, diff: %.3f' % (
         r2_score(y_train, y_train_pred),
         r2_score(y_test, y_test_pred),
         r2_score(y_train, y_train_pred) - r2_score(y_test, y_test_pred)))

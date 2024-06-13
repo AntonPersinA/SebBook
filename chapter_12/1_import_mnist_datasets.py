@@ -2,7 +2,7 @@ import os
 import struct
 import numpy as np
 
-def load_mnist(path, kind='train'):
+def load_mnist(path, kind='image500'):
     labels_path = os.path.join(path,
                                '%s-labels-idx1-ubyte' % kind)
     images_path = os.path.join(path,
@@ -20,7 +20,7 @@ def load_mnist(path, kind='train'):
         images = ((images / 255.0) - 0.5) * 2
     return images, labels
 
-# X_train, y_train = load_mnist('', kind='mnist_dataset/train')
+# X_train, y_train = load_mnist('', kind='mnist_dataset/image500')
 # X_test, y_test = load_mnist('', kind='mnist_dataset/t10k')
 
 

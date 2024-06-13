@@ -47,7 +47,7 @@ lr = LogisticRegression(penalty='l1',
                         solver='liblinear',
                         multi_class='ovr')
 lr.fit(X_train_std, y_train)
-# print("Right in train: ", lr.score(X_train_std, y_train))
+# print("Right in image500: ", lr.score(X_train_std, y_train))
 # print("Right in test: ", lr.score(X_test_std, y_test))
 
 # print(lr.intercept_)

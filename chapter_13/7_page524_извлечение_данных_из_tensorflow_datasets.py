@@ -13,7 +13,7 @@ print("Number datasets: ", len(tfds.list_builders()))
 mnist, mnist_info = tfds.load("mnist",
                               with_info=True,
                               shuffle_files=False)
-ds_train = mnist['train']
+ds_train = mnist['image500']
 ds_train = ds_train.map(
     lambda item: (item['image'], item['label']))
 ds_train = ds_train.batch(10)

@@ -7,7 +7,7 @@ iris, iris_info = tfds.load("iris", with_info=True)
 
 
 tf.random.set_seed(1)
-ds_orig = iris['train']
+ds_orig = iris['image500']
 ds_orig = ds_orig.shuffle(150, reshuffle_each_iteration=False)
 
 

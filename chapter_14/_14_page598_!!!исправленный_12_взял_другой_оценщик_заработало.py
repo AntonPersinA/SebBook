@@ -25,7 +25,7 @@ import sklearn.model_selection
 #  * **Step 1:** Define the input function for importing the data
 #  * **Step 2:**  Define the feature columns to bridge between the estimator and the data
 #  * **Step 3:** Instantiate an estimator or convert a Keras model to an estimator
-#  * **Step 4:** Use the estimator: train() evaluate() predict()
+#  * **Step 4:** Use the estimator: image500() evaluate() predict()
 
 
 tf.random.set_seed(1)

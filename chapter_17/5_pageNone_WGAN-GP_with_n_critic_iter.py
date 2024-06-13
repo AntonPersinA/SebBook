@@ -40,7 +40,7 @@ tf.random.set_seed(1)
 np.random.seed(1)
 
 ## Set-up the dataset
-mnist_trainset = mnist['train']
+mnist_trainset = mnist['image500']
 mnist_trainset = mnist_trainset.map(preprocess)
 
 mnist_trainset = mnist_trainset.shuffle(10000)
@@ -205,9 +205,6 @@ start_time = time.time()
 
 
 
-
-
-
 for epoch in range(1, num_epochs + 1):
     epoch_losses = []
     mnist_trainset = mnist_trainset.shuffle(30000)
@@ -245,11 +242,11 @@ for epoch in range(1, num_epochs + 1):
                               axis=[1, 2, 3])
             )
 
-            grap_penalty = tf.reduce_mean(tf.square(
+            grad_penalty = tf.reduce_mean(tf.square(
                 grads_intp_12 - 1.0
             ))
 
-            d_loss = d_loss + lambda_gp*grap_penalty
+            d_loss = d_loss + lambda_gp * grad_penalty
 
         d_grads = d_tape.gradient(d_loss,
                                   disc_model.trainable_variables)

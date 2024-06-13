@@ -6,7 +6,7 @@ tf.random.set_seed(1)
 
 mnist = tfds.load('mnist', download=True,
                   data_dir="datasets/mnist")
-mnist_train_orig = mnist["train"]
+mnist_train_orig = mnist["image500"]
 mnist_test_orig = mnist["test"]
 
 
@@ -14,7 +14,7 @@ mnist_test_orig = mnist["test"]
 # mnist_bldr.download_and_prepare()
 # datasets = mnist_bldr.as_dataset(shuffle_files=False)
 # print(datasets.keys())
-# mnist_train_orig, mnist_test_orig = datasets['train'], datasets['test']
+# mnist_train_orig, mnist_test_orig = datasets['image500'], datasets['test']
 
 
 

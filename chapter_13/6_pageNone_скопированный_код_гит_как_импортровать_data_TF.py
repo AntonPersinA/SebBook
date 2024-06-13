@@ -38,7 +38,7 @@ datasets = celeba_bldr.as_dataset(shuffle_files=False)
 datasets.keys()
 
 # import tensorflow as tf
-ds_train = datasets['train']
+ds_train = datasets['image500']
 assert isinstance(ds_train, tf.data.Dataset)
 
 example = next(iter(ds_train))
@@ -73,7 +73,7 @@ print(mnist_info)
 
 print(mnist.keys())
 
-ds_train = mnist['train']
+ds_train = mnist['image500']
 
 assert isinstance(ds_train, tf.data.Dataset)
 

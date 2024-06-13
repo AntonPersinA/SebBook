@@ -89,7 +89,7 @@ def preprocess(ex, mode='uniform'):
     return input_z, image
 
 
-mnist_trainset = mnist['train']
+mnist_trainset = mnist['image500']
 
 print('Before preprocessing:  ')
 example = next(iter(mnist_trainset))['image']

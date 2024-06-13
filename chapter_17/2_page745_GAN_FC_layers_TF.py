@@ -102,7 +102,7 @@ def create_samples(g_model, input_z):
     return (images+1)/2.0
 
 
-mnist_trainset = mnist['train']
+mnist_trainset = mnist['image500']
 mnist_trainset = mnist_trainset.map(
     lambda ex: preprocess(ex, mode=mode_z)
 )

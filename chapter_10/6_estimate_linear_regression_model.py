@@ -44,11 +44,11 @@ plt.show()
 
 
 from sklearn.metrics import mean_squared_error, r2_score
-print('MSE train: %.3f, test: %.3f' % (
+print('MSE image500: %.3f, test: %.3f' % (
         mean_squared_error(y_train, y_train_pred),
         mean_squared_error(y_test, y_test_pred)))
 
-print('R^2 train: %.3f, test: %.3f' % (
+print('R^2 image500: %.3f, test: %.3f' % (
         r2_score(y_train, y_train_pred),
         r2_score(y_test, y_test_pred)))
 

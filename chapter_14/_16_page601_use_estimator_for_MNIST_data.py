@@ -19,7 +19,7 @@ def train_input_fn():
     datasets = tfds.load(name='mnist',
                       download=True)
 
-    mnist_train = datasets['train']
+    mnist_train = datasets['image500']
     dataset = mnist_train.map(preprocess)
     dataset = dataset.shuffle(BUFFER_SIZE).batch(BATCH_SIZE)
     return dataset
