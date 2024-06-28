@@ -131,14 +131,14 @@ with tf.device(device_name):
         num_output_units=np.prod(image_size)
     )
     gen_model.build(input_shape=(None, z_size))
-    # gen_model.load_weights("/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter_17/model/gen_model1.keras")
+    # gen_model.load_weights("/home/anton/PycharmProjects/ML/Sebastian_Book/chapter_17/model/gen_model1.keras")
 
     disc_model = make_discriminator_network(
         num_hidden_layers=disc_hidden_layers,
         num_hidden_units=disc_hidden_units
     )
     disc_model.build(input_shape=(None, np.prod(image_size)))
-    # disc_model.load_weights("/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter_17/model/disc_model1.keras")
+    # disc_model.load_weights("/home/anton/PycharmProjects/ML/Sebastian_Book/chapter_17/model/disc_model1.keras")
 
 
 loss_fn = keras.losses.BinaryCrossentropy(from_logits=True)
@@ -233,8 +233,8 @@ for epoch in range(1, num_epoch + 1):
     # plt.savefig("plt/epoch" + str(epoch) + ".png")
     plt.show()
 
-gen_model.save("/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter_17/model/gen_model1.keras")
-disc_model.save("/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter_17/model/disc_model1.keras")
+gen_model.save("/home/anton/PycharmProjects/ML/Sebastian_Book/chapter_17/model/gen_model1.keras")
+disc_model.save("/home/anton/PycharmProjects/ML/Sebastian_Book/chapter_17/model/disc_model1.keras")
 
 
 

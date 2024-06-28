@@ -1,7 +1,7 @@
 import os
 
 # Путь к вашей папке с директориями
-path = '/home/anton/PycharmProjects/pytorch_test1/datasets/moeimouto-faces/moeimouto-faces'
+path = '//datasets/moeimouto-faces/moeimouto-faces'
 
 # Получаем список всех директорий в папке
 directories = [d for d in os.listdir(path) if os.path.isdir(os.path.join(path, d))]

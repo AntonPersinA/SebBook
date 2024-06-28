@@ -1,5 +1,5 @@
 import pandas as pd
-df_wine = pd.read_csv("/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter7/wine.data",
+df_wine = pd.read_csv("//Sebastian_Book/chapter7/wine.data",
                       header=None)
 df_wine.columns = ['Class label', 'Alcohol', 'Malic acid', 'Ash',
                    'Alcalinity of ash', 'Magnesium', 'Total phenols',

@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 import pandas as pd
 import numpy as np
-df_wine = pd.read_csv('/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter4/wine.data', header=None)
+df_wine = pd.read_csv('//Sebastian_Book/chapter4/wine.data', header=None)
 
 from sklearn.model_selection import train_test_split
 

@@ -6,7 +6,7 @@ import pathlib
 import pickle
 
 
-def load_anime(classes_num = 173, image_per_girl = 2, path='/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter_14/datasets/moeimouto-faces/moeimouto-faces/'):
+def load_anime(classes_num = 173, image_per_girl = 2, path='/home/anton/PycharmProjects/ML/Sebastian_Book/chapter_14/datasets/moeimouto-faces/moeimouto-faces/'):
     items = sorted(os.listdir( #classes_num это именно количество классов, не номер
         path=path))[1:]
     res_img = []

@@ -12,7 +12,7 @@ learning_rate = 1e-3
 epochs = 5
 
 
-def data_get(path="/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book"):
+def data_get(path="/home/anton/PycharmProjects/ML/Sebastian_Book"):
     arr = sorted(os.listdir(path=path))
     filtered_arr = [s for s in arr if "chapter" in s]
 
@@ -30,11 +30,11 @@ def data_get(path="/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book"):
     return result
 
 
-text = data_get(path="/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book")
+text = data_get(path="//Sebastian_Book")
 
 
 import pickle
-with open('/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter_16/data/SebBookCodeTextData', 'wb') as f:
+with open('//Sebastian_Book/chapter_16/data/SebBookCodeTextData', 'wb') as f:
     pickle.dump(text, f)
 
 char_set = set(text)

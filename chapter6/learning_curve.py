@@ -23,7 +23,7 @@ from scipy import __version__ as scipy_version
 from sklearn.utils import resample
 
 df = pd.read_csv(
-    "/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter6/wdbc.data",
+    "//Sebastian_Book/chapter6/wdbc.data",
     header=None)
 
 

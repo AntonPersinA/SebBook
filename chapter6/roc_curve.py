@@ -1,6 +1,6 @@
 import pandas as pd
 df = pd.read_csv(
-    "/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter6/wdbc.data",
+    "//Sebastian_Book/chapter6/wdbc.data",
     header=None)
 
 from sklearn.preprocessing import LabelEncoder

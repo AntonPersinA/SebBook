@@ -288,8 +288,8 @@ for epoch in range(1, num_epoch + 1):
     # plt.savefig("plt/epoch" + str(epoch) + ".png")
     plt.show()
 
-gen_model.save("/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter_17/model/dc_gen_model2.keras")
-disc_model.save("/home/anton/PycharmProjects/pytorch_test1/Sebastian_Book/chapter_17/model/dc_disc_model2.keras")
+gen_model.save("/home/anton/PycharmProjects/ML/Sebastian_Book/chapter_17/model/dc_gen_model2.keras")
+disc_model.save("/home/anton/PycharmProjects/ML/Sebastian_Book/chapter_17/model/dc_disc_model2.keras")
 
 
 
