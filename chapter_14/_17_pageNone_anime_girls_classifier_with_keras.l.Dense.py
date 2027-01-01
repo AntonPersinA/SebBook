@@ -3,7 +3,7 @@ import tensorflow as tf
 import numpy as np
 import pathlib
 
-def load_anime(classes_num = 173, path='/home/anton/PycharmProjects/ML/Sebastian_Book/chapter_14/datasets/moeimouto-faces/moeimouto-faces/'):
+def load_anime(classes_num = 173, path='/home/anton/Загрузки/Файлы/JatBrainsIDEs/PyCharm/ML/Sebastian_Book/chapter_14/datasets/moeimouto-faces/moeimouto-faces/'):
     items = sorted(os.listdir(
         path=path))[1:]
     res_img = []

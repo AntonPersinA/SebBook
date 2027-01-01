@@ -1,4 +1,23 @@
 from sklearn.datasets import make_blobs
+from sklearn.datasets import make_moons
+
+X, y = make_moons(n_samples=150,
+                  noise=0.05,
+                  random_state=0)
+
+import matplotlib.pyplot as plt
+plt.scatter(X[:, 0],
+            X[:, 1],
+            c='blue',
+            marker='o',
+            edgecolor='black',
+            s=50)
+plt.grid()
+plt.tight_layout()
+plt.legend(loc='best')
+plt.show()
+
+
 a = 0.6
 X, y = make_blobs(n_samples=150,
                   n_features=2,
@@ -7,7 +26,7 @@ X, y = make_blobs(n_samples=150,
                   shuffle=True,
                   random_state=0)
 
-import matplotlib.pyplot as plt
+
 plt.scatter(X[:, 0],
             X[:, 1],
             c='blue',
@@ -55,7 +74,7 @@ plt.legend(scatterpoints=1)
 plt.grid()
 plt.tight_layout()
 #plt.savefig('images/11_02.png', dpi=300)
-plt.show()
+# plt.show()
 
 
 
@@ -80,7 +99,7 @@ plt.xlabel('Number of clusters')
 plt.ylabel('Искажение(почти SSE, смотри стр 428)')
 plt.tight_layout()
 #plt.savefig('images/11_03.png', dpi=300)
-plt.show()
+# plt.show()
 
 
 

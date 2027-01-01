@@ -1,8 +1,8 @@
-#/home/anton/PycharmProjects/ML/Sebastian_Book/chapter6
+#/home/anton/Загрузки/Файлы/JatBrainsIDEs/PyCharm/ML/Sebastian_Book/chapter6
 import pandas as pd
 
 df = pd.read_csv(
-    "//Sebastian_Book/chapter6/wdbc.data",
+    "/home/anton/Загрузки/Файлы/JatBrainsIDEs/PyCharm/ML/Sebastian_Book/chapter6/wdbc.data",
     header=None)
 
 from sklearn.preprocessing import LabelEncoder

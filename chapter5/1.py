@@ -1,6 +1,6 @@
 import pandas as pd
 
-df_wine = pd.read_csv('//Sebastian_Book/chapter4/wine.data', header=None)
+df_wine = pd.read_csv('/home/anton/Загрузки/Файлы/JatBrainsIDEs/PyCharm/ML/Sebastian_Book/chapter4/wine.data', header=None)
 
 from sklearn.model_selection import train_test_split
 

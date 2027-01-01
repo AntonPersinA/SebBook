@@ -12,7 +12,7 @@ learning_rate = 1e-3
 epochs = 5
 
 
-def data_get(path="/home/anton/PycharmProjects/ML/Sebastian_Book"):
+def data_get(path="/home/anton/Загрузки/Файлы/JatBrainsIDEs/PyCharm/ML/Sebastian_Book"):
     arr = sorted(os.listdir(path=path))
     filtered_arr = [s for s in arr if "chapter" in s]
 
